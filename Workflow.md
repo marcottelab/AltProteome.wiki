@@ -1,6 +1,6 @@
 # Pipeline Overview
 
-![Workflow figure](https://github.com/marcottelab/AltProteome/blob/master/images/workflow.png?raw=true)
+![Workflow figure](https://github.com/marcottelab/AltProteome/blob/master/images/Workflow.png?raw=true)
 
 ## Generation of Search Database
 
