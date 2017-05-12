@@ -1,6 +1,6 @@
 # Results
 
-![Results figure](https://github.com/marcottelab/AltProteome/blob/master/images/Alt_orfs_results.png?raw=true)
+![Results figure](https://github.com/marcottelab/AltProteome/blob/master/images/Alt_orfs_results.png)
 
 After running our SearchGUI and PeptideShaker pipeline on the HEK and HeLa fractionation datasets, we were independently able to identify ~2400 and ~1900 proteins respectively. The figure above also describes the distribution of Peptide and PSM counts across the two datasets. As shown in the figure below, we found evidence for only 13 confidently identified AltORFs from a starting database of ~130,000 sequences.
 
@@ -12,7 +12,6 @@ From our analysis we found only 2 unique peptides mapping confidently to 2 AltOR
 # Future Directions
 
 As Vanderperre _et.al_ have shown the presence of AltORFs _in vivo_ further validation with multiple fractionation experiments would be required to confidently identify alternatively translated reading frames. Reducing the search space by filtering out known proteins or validating poorly identified proteins with confident spectra may improve the performance of the search algorithms in detecting AltORFs (presumably) translated at lower levels. Our pipeline can be further extended to other proteomics datasets to understand differences in the alternative proteome if existent. 
-
 
 
 
