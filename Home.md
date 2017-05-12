@@ -7,6 +7,6 @@ We will extend this to already existing mass spectrometry based proteomics and/o
 
 ## **Defining Alternative ORFs**
 
-![AltORF Figure](https://github.com/dvanderwood/AltProteome/blob/master/images/Altorfs_1.png?raw=true)
+![AltORF Figure](https://github.com/marcottelab/AltProteome/blob/master/images/Altorfs_1.png?raw=true)
 
 We have chosen to define altORFs as sequences with a start codon in the UTRs and overlapping with reference ORFs inclusive of all reading frames greater than 40 codons. We curated ~125,000 possible protein sequences for our lookup database generated from _in silico_ translation from Vanderperre _et.al_ (1).
