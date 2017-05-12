@@ -1,6 +1,6 @@
 # Pipeline Overview
 
-![Workflow figure](https://github.com/riddhiman92/AltProteome/blob/master/images/altorfs_2.png?raw=true)
+![Workflow figure](https://github.com/marcottelab/AltProteome/blob/master/images/altorfs_2.png?raw=true)
 
 ## Generation of Search Database
 
